@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Philipp | Social</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #0f172a, #020617);
+        color: white;
+        text-align: center;
+    }
+
+    .container {
+        max-width: 500px;
+        margin: 50px auto;
+        padding: 20px;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.05);
+        border-radius: 20px;
+        padding: 30px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+    }
+
+    h1 {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+    }
+
+    .tag {
+        color: #38bdf8;
+        margin-bottom: 20px;
+    }
+
+    .btn {
+        display: block;
+        margin: 15px 0;
+        padding: 15px;
+        border-radius: 12px;
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .tiktok {
+        background: linear-gradient(45deg, #ff0050, #00f2ea);
+    }
+
+    .insta {
+        background: linear-gradient(45deg, #833ab4, #fd1d1d, #fcb045);
+    }
+
+    .btn:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 15px rgba(255,255,255,0.5);
+    }
+
+    .footer {
+        margin-top: 20px;
+        font-size: 0.8em;
+        color: #94a3b8;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>Philipp ⚡</h1>
+        <div class="tag">17 | Gaming | Social Media</div>
+
+        <a class="btn tiktok" href="https://www.tiktok.com/@Philipp.x45" target="_blank">
+            🎵 TikTok – @Philipp.x45
+        </a>
+
+        <a class="btn insta" href="https://www.instagram.com/Philipp.x45" target="_blank">
+            📸 Instagram – @Philipp.x45
+        </a>
+
+        <div class="footer">
+            Made with ⚡ Gaming Vibes
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
